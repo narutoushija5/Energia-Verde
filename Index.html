@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Energía Verde - Todo sobre Biogás</title>
+    <link rel="stylesheet" href="styles.css">
+
+<body>
+    <header>
+        <h1>Energía Verde</h1>
+        <p>Soluciones sostenibles con biogás</p>
+    </header>
+    
+    <nav>
+        <ul>
+            <li><a href="Index.html">introduccion</a></li>
+            <li><a href="Producto.html">Nuestro Producto</a></li>
+            <li><a href="#proceso">Quienes somos</a></li>
+            <li><a href="#contacto">Contacto</a></li>
+        </ul>
+    </nav>
+</head>
+<body>
+
+<div class="slider">
+  <input type="radio" name="slide" id="slide1" checked>
+  <input type="radio" name="slide" id="slide2">
+  <input type="radio" name="slide" id="slide3">
+
+  <div class="slides">
+    <div class="slide"><img src="Imagenes del proyecto de  grado/Biogas Power Realization_ Benefits and Opportunities.jpg" alt=""></div>
+    <div class="slide"><img src="Imagenes del proyecto de  grado/Ilustração de biogás desenhada à mão _ Vetor Grátis.jpg" alt=""></div>
+    <div class="slide"><img src="Imagenes del proyecto de  grado/wtf are u looking at.jpg" alt=""></div>
+  </div>
+
+  <div class="navigation">
+    <label for="slide1"></label>
+    <label for="slide2"></label>
+    <label for="slide3"></label>
+  </div>
+</div>
+
+<style>
+.slider {
+  width: 600px;
+  height: 300px;
+  position: relative;
+  overflow: hidden;
+  margin: auto;
+}
+.slides {
+  width: 300%;
+  display: flex;
+  transition: 0.6s;
+}
+.slide {
+  width: 100%;
+  flex-shrink: 0;
+}
+.slide img {
+  width: 600px;
+  height: 300px;
+  object-fit: cover;
+  border-radius: 24px;
+  padding:12px;
+}
+input[name="slide"] {
+  display: none;
+}
+
+#slide1:checked ~ .slides {transform: translateX(0);}
+#slide2:checked ~ .slides {transform: translateX(-100%);}
+#slide3:checked ~ .slides {transform: translateX(-200%);}
+
+.navigation {
+  position: absolute;
+  bottom: 20px;
+  left: 50%;
+  transform: translateX(-50%);
+  display: flex;
+}
+.navigation label {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: white;
+  margin: 0 5px;
+  cursor: pointer;
+}
+</style>
+<script>
+let counter = 1;
+let direction = 1;
+const totalSlides = 3;
+
+setInterval(() => {
+  counter += direction;
+
+  if (counter > totalSlides) {
+    direction = -1;
+    counter = totalSlides - 1;
+  }
+  if (counter < 1) {
+    direction = 1;
+    counter = 2;
+  }
+
+  document.getElementById('slide' + counter).checked = true;
+}, 4000);
+</script>
+
+</body>
+    
+    <section class="hero" id="inicio">
+        <div class="hero-content">
+            <h1>Energía Renovable del Futuro</h1>
+            <p>Descubre cómo el biogás puede transformar residuos en energía limpia y sostenible para tu hogar o negocio.</p>
+        </div>
+    </section>
+    
+    <main class="container">
+        <section id="que-es">
+            <h2 class="section-title">¿Qué es el Biogás?</h2>
+            <div class="features">
+              <div class="feature-card">
+  <div class="text-box">
+    <h3>Energía Limpia</h3>
+    <p>El biogás es una mezcla de gases producidos por la descomposición de materia orgánica en ausencia de oxígeno. Contiene principalmente metano (CH₄) y dióxido de carbono (CO₂).</p>
+  </div>
+  <div class="video-box">
+    <video src="Imagenes del proyecto de  grado/Minecraft_ 1.21.3 - Un jugador 2025-07-17 19-57-02.mp4" muted autoplay loop></video>
+  </div>
+</div>
+
+              <div class="feature-card">
+  <div class="text-box">
+    <h3>Fuente Renovable</h3>
+    <p>Se produce a partir de residuos agrícolas, estiércol, lodos de depuradora, residuos alimenticios y cultivos energéticos, convirtiendo desechos en recursos valiosos.</p>
+  </div>
+  <div class="video-box">
+    <video src="Imagenes del proyecto de  grado/Minecraft_ 1.21.3 - Un jugador 2025-07-17 19-57-02.mp4" muted autoplay loop></video>
+  </div>
+</div>
+              <div class="feature-card">
+  <div class="text-box">
+    <h3>Múltiples Usos</h3>
+    <p>Puede utilizarse para generar electricidad, calor, como combustible para vehículos o ser procesado para obtener biometano, equivalente al gas natural.</p>
+  </div>
+  <div class="video-box">
+    <video src="Imagenes del proyecto de  grado/Minecraft_ 1.21.3 - Un jugador 2025-07-17 19-57-02.mp4" muted autoplay loop></video>
+  </div>
+</div>
+            </div>
+            
+        </section>
+        
+        <section id="proceso">
+            <h2 class="section-title">Proceso de Producción</h2>
+            <div class="process">
+                <p>La producción de biogás ocurre a través de un proceso natural llamado digestión anaeróbica, que consta de cuatro etapas principales:</p>
+                
+                <div class="process-steps">
+                    <div class="step">
+                        <div class="step-number">1</div>
+                        <h4>Hidrólisis</h4>
+                        <p>Las bacterias descomponen las moléculas complejas en compuestos más simples.</p>
+                    </div>
+                    <div class="step">
+                        <div class="step-number">2</div>
+                        <h4>Acidogénesis</h4>
+                        <p>Los microorganismos convierten los compuestos simples en ácidos grasos volátiles.</p>
+                    </div>
+                    <div class="step">
+                        <div class="step-number">3</div>
+                        <h4>Acetogénesis</h4>
+                        <p>Las bacterias transforman los productos anteriores en acetato, hidrógeno y CO₂.</p>
+                    </div>
+                    <div class="step">
+                        <div class="step-number">4</div>
+                        <h4>Metanogénesis</h4>
+                        <p>Los metanógenos producen metano a partir de los productos de las etapas anteriores.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <section id="beneficios">
+            <h2 class="section-title">Beneficios del Biogás</h2>
+            <div class="benefits">
+                <ul class="benefits-list">
+                    <li>Reduce las emisiones de gases de efecto invernadero</li>
+                    <li>Gestión sostenible de residuos orgánicos</li>
+                    <li>Producción descentralizada de energía</li>
+                    <li>Genera empleo en zonas rurales</li>
+                    <li>Reduce la dependencia de combustibles fósiles</li>
+                    <li>Produce biofertilizante como subproducto</li>
+                    <li>Soluciona problemas de olores en granjas</li>
+                    <li>Reduce la contaminación de aguas subterráneas</li>
+                </ul>
+            </div>
+        </section>
+        
+        <section id="calculadora">
+            <h2 class="section-title">Calculadora de Potencial de Biogás</h2>
+            <div class="calculator">
+                <p>Calcula cuánto biogás podrías generar con tus residuos:</p>
+                
+                <form class="calculator-form">
+                    <div class="form-group">
+                        <label for="waste-type">Tipo de residuo:</label>
+                        <select id="waste-type" name="waste-type">
+                            <option value="manure">Estiércol animal</option>
+                            <option value="food">Residuos alimenticios</option>
+                        </select>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="waste-amount">Cantidad (kg/día):</label>
+                        <input type="number" id="waste-amount" name="waste-amount" min="1" value="100">
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="methane-content">Contenido de metano (%):</label>
+                        <input type="number" id="methane-content" name="methane-content" min="1" max="100" value="60">
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="digester-efficiency">Eficiencia del digestor (%):</label>
+                        <input type="number" id="digester-efficiency" name="digester-efficiency" min="1" max="100" value="70">
+                    </div>
+                    
+                    <button type="button" onclick="calculateBiogas()">Calcular</button>
+                    
+                    <div class="result" id="result">
+                        <h3>Resultados:</h3>
+                        <p id="biogas-volume"></p>
+                        <p id="energy-potential"></p>
+                        <p id="co2-reduction"></p>
+                    </div>
+                </form>
+            </div>
+        </section>
+    </main>
+    
+    <footer id="contacto">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>Contacto</h3>
+                <p>Ariza cuñado</p>
+            </div>
+            
+            <div class="footer-section">
+                <h3>Enlaces útiles</h3>
+                <p><a href="#">Normativas</a></p>
+                <p><a href="#">Subvenciones</a></p>
+                <p><a href="#">Casos de éxito</a></p>
+            </div>
+            
+            <div class="footer-section">
+                <h3>Síguenos</h3>
+                <div class="social-icons">
+                    <a href="https://wa.me/573106993918" aria-label="WhatsApp">📱</a>
+                    <a href="#" aria-label="Tiktok">📘</a>
+                    <a href="https://www.instagram.com/biodigestor_1?igsh=Z3hzZGg5aWpnZ3I2" aria-label="Instagram"><img src="Imagenes del proyecto de  grado/instagram.jpg"></a>
+                </div>
+            </div>
+        </div>
+        
+        <div class="copyright">
+            <p>&copy; 2025 Energía Verde - Todos los derechos reservados</p>
+        </div>
+    </footer>
+    
+    <script src="functions.js"></script>
+</body>
+</html>
